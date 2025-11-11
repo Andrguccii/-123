@@ -1,0 +1,193 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шарматюрь</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<style>
+    .mini-title {
+
+    }
+
+    .header_banner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+    .text-about {
+        margin-bottom: 150px;
+    }
+    .logo-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+    
+    .logo-link:hover .name-site {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+    .opinions-block {
+        background: #2A2A25;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        margin: 100px auto;
+        max-width: 800px;
+        border: 3px solid #FFE80E;
+        transition: all 0.3s ease;
+    }
+    
+    .opinions-block:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(244, 142, 0, 0.3);
+    }
+    
+    .opinions-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+    
+    .opinions-title {
+        font-size: 48px;
+        font-weight: 700;
+        color: #F48E00;
+        margin-bottom: 20px;
+    }
+    
+    .opinions-text {
+        font-size: 28px;
+        font-weight: 400;
+        color: #ffffff;
+        line-height: 1.4;
+    }
+    
+    .arrow-icon {
+        font-size: 40px;
+        margin-top: 15px;
+        color: #FFE80E;
+    }
+</style>
+<body>
+    <!--Шапка-->
+    <div class="header">
+        <div class="header_name-site">
+            <a href="index.html" class="logo-link">
+                <h1 class="name-site">Шарматюрь</h1>
+            </a>
+        </div>
+        <div class="header_banner" style="color: white;">  
+            <div class="text-about">
+                <h2 class="mini-title" style="margin-bottom: 81px;">Шаурма</h2> 
+                <p class="about-txt">Это популярное блюдо быстрого питания <br>ближневосточного и средиземноморского <br>
+                    происхождении. Это лепешка в которую завернуты тонко <br>
+                     нарезанное обжаренное мясо и овощи, часто с <br> добавлением соуса.</p>
+                        <p class="about-txt" style="border: 2px solid #FFE80E; padding: 10px; display: inline-block; border-radius: 15px;">
+            Этот сайт создан для оценки шаурмечных в городе Новодвинск
+        </p>
+        </div>
+    </div>
+
+    <!--Вторая шаурмппа-->
+    <div class="shaurma">
+        <h2 class="mini-title" style="margin-top: 183px;">Лучшие шаурмечные в городе</h2>
+        
+        <!-- Первая шаурмечная -->
+        <a href="shaurma1.html" class="sha-link">
+            <div class="first-shaurma">
+                <img src="assets/img/Sc1.png" alt=""  class="img-sh">
+                <div class="about-shaurma" >
+                    <h3 class="title-sh">Wаурма</h3>
+                    <p class="about-sh">
+                        Сеть быстрого питания Wаурма! Готовим вкусную шаурму высокого качества.
+                    </p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Вторая шаурмечная  -->
+        <a href="shaurma2.html" class="sha-link">
+            <div class="second-shaurma">
+               
+                <div class="about-shaurma">
+                    <h3 class="title-sh">Шаурма Хаус </h3>
+                    <p class="about-sh">
+                        Сочная, вкусная, лучшая шаурма в городе! восхитительный гирос! Это все для вас!!!
+                    </p>
+                </div>
+                 <img src="assets/img/Sc2.png" alt="" class="img-sh">
+            </div>
+        </a>
+        
+
+        <!-- Третья шаурмечная -->
+        <a href="shaurma3.html" class="sha-link">
+            <div class="third-shaurma">
+                <img src="assets/img/Sc3.png" alt="" class="img-sh">
+                <div class="about-shaurma">
+                    <h3 class="title-sh">Кус-Кус</h3>
+                    <p class="about-sh">
+                        Быстро, вкусно, с хорошей ценой! Сочная!
+                    </p>
+                </div>
+            </div>
+        </a>
+         <a href="mnenie.html" class="opinions-link">
+        <div class="opinions-block">
+            <h2 class="opinions-title">Мнение наших эксшарматюров</h2>
+            <p class="opinions-text">
+                Узнайте, что думают настоящие ценители шаурмы о лучших заведениях города! 
+                Честные отзывы и рекомендации от тех, кто знает толк в настоящей шаурме.
+            </p>
+            <div class="arrow-icon">➞</div>
+        </div>
+    </a>
+
+    </div>
+
+     <!--тзывы-->
+     <div class="feedback">
+        <h2 class="mini-title" style="margin-top: 183px;">Наши эксшарматюры</h2>
+        <div class="feedback-item">
+            <div class="item-1 it" style="margin-top: 150px;">
+                <img src="assets/img/il1.png" alt="">
+                <div style="text-align:center; margin-top: 10px;">
+                    <p class="feed-name">Арсений Л</p>
+                    <p class="feed-ab">Просто Сеня <br>
+                        (не позировал)</p>
+                </div>
+
+            </div>
+            <div class="item-2 it ">
+                <img src="assets/img/il2.png" alt="">
+                <div style="text-align:center; margin-top: 10px;">
+                        <p class="feed-name">Иван П</p>
+                        <p class="feed-ab">Профессионал <br>
+                            своего дела</p>
+                    </div>
+
+            </div>
+            <div class="item-3 it" style="margin-top: 150px;">
+                <img src="assets/img/il3.png" alt="">
+                <div style="text-align:center; margin-top: 10px;">
+                    <p class="feed-name">Михаил А</p>
+                    <p class="feed-ab">Профессионал  <br>
+                
+не своего дела</p>
+</div>
+            </div>
+        </div>
+     </div>
+
+</body>
+</html>

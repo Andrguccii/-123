@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мнения эксшарматюров - Шарматюрь</title>
+    <link rel="stylesheet" href="assets/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <style>
+        .page-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .opinion-section {
+            margin: 50px 0;
+        }
+        
+        .opinion-title {
+            font-size: 64px;
+            font-weight: 800;
+            text-align: center;
+            color: #F48E00;
+            margin-bottom: 50px;
+        }
+        
+        /* Стили для таблицы в стиле главной страницы */
+        table.iksweb {
+            width: 100%;
+            border-collapse: collapse;
+            border-spacing: 0;
+            height: auto;
+            margin: 50px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(244, 142, 0, 0.2);
+        }
+        
+        table.iksweb td, table.iksweb th {
+            border: 2px solid #F48E00;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+        
+        table.iksweb th {
+            background: #F48E00;
+            color: white;
+            font-weight: 600;
+            font-size: 24px;
+            height: 60px;
+        }
+        
+        table.iksweb td {
+            background: #FFF1DE;
+            color: #333;
+            height: 50px;
+            font-weight: 400;
+        }
+        
+        table.iksweb tr:nth-child(even) td {
+            background: #FFE4B5;
+        }
+        
+        table.iksweb tr:hover td {
+            background: #FFD700;
+            transition: background 0.3s ease;
+        }
+        
+        .opinion-card {
+            background: #FFF1DE;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 2px solid #F48E00;
+        }
+        
+        .opinion-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .opinion-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #F48E00;
+            margin-right: 20px;
+        }
+        
+        .opinion-name {
+            font-size: 28px;
+            font-weight: 600;
+            color: #F48E00;
+        }
+        
+        .opinion-restaurant {
+            font-size: 20px;
+            color: #666;
+        }
+        
+        .opinion-text {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .opinion-rating {
+            color: #F48E00;
+            font-size: 24px;
+            margin-top: 15px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            background: #F48E00;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 40px;
+            font-size: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .back-link:hover {
+            background: #e67e00;
+            transform: translateY(-2px);
+        }
+        
+        .logo-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .logo-link:hover .name-site {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .table-section {
+            margin: 80px 0;
+        }
+        
+        .table-title {
+            font-size: 48px;
+            font-weight: 700;
+            text-align: center;
+            color: #F48E00;
+            margin-bottom: 30px;
+        }
+        
+        .table-description {
+            text-align: center;
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 40px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header_name-site">
+            <a href="index.html" class="logo-link">
+                <h1 class="name-site">Шарматюрь</h1>
+            </a>
+        </div>
+    </div>
+
+   <div class="page-content">
+        <div class="opinion-section">
+            <h2 class="opinion-title">Мнения наших эксшарматюров</h2>
+     <div class="table-section">
+            <h2 class="table-title">Плюсы</h2>
+        
+            
+            <table class="iksweb">
+                <tr class="li">
+                    <th>Наши эксшарматюры</th>
+                    <th>Wаурма</th>
+                    <th>Шаурма хаус</th>
+                    <th>Кус-Кус</th>
+                </tr>
+                <tr class="li">
+                    <td>Иван П</td>
+                    <td>+ Быстро приготовили</td>
+                    <td>+ Всё круто</td>
+                    <td>+ Не покусали</td>
+                </tr>
+                <tr class="li">
+                    <td>Михаил А</td>
+                    <td>+ Приятная обстановка</td>
+                    <td>+ Попался волос</td>
+                    <td>+ Классный шаурмист</td>
+                </tr>
+                <tr class="li">
+                    <td>Арсений Л</td>
+                    <td>+ Просто Сеня</td>
+                    <td>+ Вкусна шаварма</td>
+                    <td>+ Это же Сенька</td>
+                </tr>
+            </table>
+        </div>
+        <div class="table-section">
+            <h2 class="table-title">Минусы</h2>
+            <p class="table-description">
+             
+            </p>
+            
+            <table class="iksweb">
+                <tr class="li">
+                    <th>Наши эксшарматюры</th>
+                    <th>Wаурма</th>
+                    <th>Шаурма хаус</th>
+                    <th>Кус-Кус</th>
+                </tr>
+                <tr class="li">
+                    <td>Иван П</td>
+                    <td class="negative-cell">- Нету</td>
+                    <td class="negative-cell">- Не понравился волос</td>
+                    <td class="negative-cell">- Нету</td>
+                </tr>
+                <tr class="li">
+                    <td>Михаил А</td>
+                    <td class="negative-cell">- Претензия не имею</td>
+                    <td class="negative-cell">- Далеко от дома</td>
+                    <td class="negative-cell">- Нету</td>
+                </tr>
+                <tr class="li">
+                    <td>Арсений Л</td>
+                    <td class="negative-cell">- Далеко от дома</td>
+                    <td class="negative-cell">- Далеко от дома</td>
+                    <td class="negative-cell">- Далеко от дома</td>
+                </tr>
+            </table>
+        </div>
+
+        
+    </div>
+
+        
+            
+    
+    </div>
+</body>
+</html>
